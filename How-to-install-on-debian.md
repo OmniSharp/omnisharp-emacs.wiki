@@ -21,6 +21,9 @@ apt-get install curl
 
 ## Install MELPA plugin repository for emacs
 By default emacs only uses the gnu repositories which don't contain omnisharp plugin. The repository needs to be added to the emacs init file. There is one emacs init file for each user, so run this in a user account.
+
+**The available packages are only installed for the connected user; not for a users on the system.**
+
 Put into ~/.emacs file:
 ```
 (require 'package)
