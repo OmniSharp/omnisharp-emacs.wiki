@@ -45,6 +45,7 @@ Then install the plugin via
 ```
 M-x package-install omnisharp
 ```
+_How can I test that omnisharp plugin is running and that it connects to omnisharp server??_
 
 
 
