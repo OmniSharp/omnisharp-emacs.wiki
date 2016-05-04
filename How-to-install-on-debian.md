@@ -45,7 +45,8 @@ Then install the plugin via
 ```
 M-x package-install omnisharp
 ```
-_How can I test that omnisharp plugin is running and that it connects to omnisharp server??_
+
+Once the server is started, you can test connectivity with `M-x omnisharp-check-alive-status`.
 
 
 
