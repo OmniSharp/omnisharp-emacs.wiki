@@ -50,7 +50,7 @@ to edit it structurally.
   activate lispy. You can do this by e.g. pressing `(` or `)` in normal mode or
   `)` in insert mode - this will jump to the previous/next parenthesis and read
   the following commands as lispy commands.
-- now press `p` [lispy-eval-other-window](http://oremacs.com/lispy/#lispy-eval-other-window).
+- now press `p` ([lispy-eval-other-window](http://oremacs.com/lispy/#lispy-eval-other-window)).
   This will run the expression at point in the context of the split window.
 - after this you should see the split window opening the desired file. Now you
   can continue to run expressions in the test buffer by pressing `p` when your
