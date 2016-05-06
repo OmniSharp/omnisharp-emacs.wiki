@@ -1,7 +1,7 @@
 Intro
 =
 
-This is a tutorial on how a way to run the integration tests, a way that
+This is a tutorial on a way to run the integration tests, a way that
 provides the developer the best of both worlds:
 - the joy of interactive development that Emacs in general gives
 - repeatability and reliability that written tests offer
