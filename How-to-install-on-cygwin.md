@@ -6,7 +6,7 @@ https://cygwin.com/ml/cygwin/2013-12/msg00345.html
 
 To work around this, you can run it on mono.
 
-- Install latest mono runtime
+- Install latest mono runtime http://www.mono-project.com/download/
 - Download and unpack mono release from https://github.com/OmniSharp/omnisharp-roslyn/releases
 - Create an `omnisharp` shell script like:
 ```
